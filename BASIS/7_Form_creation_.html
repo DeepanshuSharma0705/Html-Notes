@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form creation</title>
+</head>
+<body>
+  <!-- 1st form -->
+   <form >
+    <!-- to add label use input  -->
+     <label for="Email">Enter your Email id</label>
+     <input type="text" id="Email">
+      <br/>
+      <br/>
+     <label for="Password">Enter your Mail Password</label>
+     <input type="text" id="Password">
+     <br/><br/>
+
+    <!-- using button . using input tag -->
+     <input type="submit" value="Click here" id=""> 
+     <!-- also can make using buttom  -->
+    <button>submit</button>
+
+    <br> 
+    <br>
+   </form>
+
+   <!-- 2nd form using radio button -->
+    <form >
+      <legend>Enter your Gender</legend>
+      <input type="radio" id="male">
+      <label for="male">Male</label>
+
+      <input type="radio" id="female">
+      <label for="female">female</label>
+
+      <input type="radio" id="Other">
+      <label for="Other">Other</label>
+      <br>
+      <input type="submit" value="cleck here to summit your Gender">
+      <br>
+      <br>
+    </form>
+
+    <!-- 3 form to take date inpute -->
+     <form >
+      <label for="Enter data"> Enter your date</label>
+      <input type="date" id="Enter date">
+     </form>
+
+     <br>
+     <br>
+     <!-- 4 form usig place holder: what splace holder:- sometime we also provide ex how you should data Enterd. it will in fadead style / dummy text-->
+
+     <form >
+      <label for="User mail">Enter you mail id</label>
+      <input type="text" id="User mail" placeholder="xpfd@gamil.com">
+      <br>
+      <label for="Password">Enter your Mail Password</label>
+     <input type="text" id="Password" placeholder="1234353">
+
+     <br>
+     <input type="submit" value="submit">
+     </form>
+    <br>
+    <br>
+
+    <!-- 5 form Dropdown creation -->
+     <form >
+      <label for="s1">choose any one dish :</label>
+      <select name="Dishes" id="s1" >
+        <!-- for option  -->
+         <option value="">toffe</option>
+         <option value="">tea</option>
+         <option value="">milk</option>
+         <option value="">drinkn</option>
+      </select>
+     </form>
+     <br>
+     <br>
+
+     <!-- 6 form taking multi_text input Ex- discreption -->
+     <form >
+        <fieldset>
+          <legend>Enter your self:</legend>
+          <textarea name="text" id="text" cols="30" rows="5" placeholder="Discreption"></textarea>
+
+          <input type="submit" value="click here">
+        </fieldset>
+      </form>
+</body>
+</html>
